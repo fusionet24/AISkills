@@ -1,5 +1,7 @@
 # AISkills
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A centralized repository for AI skills following the Anthropic skills pattern. This repository enables you to develop, test, and maintain reusable AI skills for Claude and GPT-5.2 that can be shared across projects.
 
 > 📚 **New here?** Check out the [Quick Start Guide](QUICKSTART.md) to get started quickly!
@@ -190,4 +192,4 @@ gh act pull_request
 
 ## 📄 License
 
-This repository is available under the MIT License. See [LICENSE](LICENSE) for details.
+This repository is available under the MIT + NO CLAUDE License (`MITNC-1.0`). See [LICENSE](LICENSE) for details.
